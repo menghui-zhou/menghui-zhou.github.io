@@ -76,10 +76,6 @@ Google Scholar citations: **<span id="total_cit" title="Last checked: {{ site.da
   **Menghui Zhou**, Vitaveska Lanfranchi, Po Yang.<br>
   *Conference on Neural Information Processing Systems (NeurIPS), 2026.*
 
-- **BIBM 2026** — [Generalisable ReduNet: The Simplest Class-Wise Structure for White-Box Representation Learning](https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_Full.html#ws19)<br>
-  **Menghui Zhou**, Xulong Wang, Gaoshan Bi, Jun Qi, Po Yang.<br>
-  *IEEE International Conference on Bioinformatics and Biomedicine (BIBM), 2026.*
-
 - **TKDE 2024** — [Integrating Visualised Automatic Temporal Relation Graph into Multi-Task Learning for Alzheimer's Disease Progression Prediction](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10495318)<br>
   **Menghui Zhou**, Xulong Wang, Tong Liu, Yun Yang, Po Yang.<br>
   *IEEE Transactions on Knowledge and Data Engineering (TKDE), 2024.*
@@ -91,22 +87,6 @@ Google Scholar citations: **<span id="total_cit" title="Last checked: {{ site.da
 - **AAAI 2023** — [Robust Temporal Smoothness in Multi-Task Learning](https://ojs.aaai.org/index.php/AAAI/article/view/26351)<br>
   **Menghui Zhou**, Yu Zhang, Yun Yang, Tong Liu, Po Yang.<br>
   *AAAI Conference on Artificial Intelligence (AAAI), 2023.*
-
-- **BIBM 2024** — [Learning Interpretable Continuous Representation for Alzheimer's Disease Classification](https://doi.org/10.1109/BIBM62325.2024.10821731)<br>
-  **Menghui Zhou**, Mingxia Wang, Yu Zhang, Zhipeng Yuan, Vitaveska Lanfranchi, Po Yang.<br>
-  *IEEE International Conference on Bioinformatics and Biomedicine (BIBM), 2024.*
-
-- **BIBM 2023** — Integrating Automatic Temporal Relation Graph into Multi-Task Learning for Alzheimer's Disease Progression Prediction<br>
-  **Menghui Zhou**, T. Liu, X. Wang, K. Liu, Y. Zhang, P. Yang.<br>
-  *IEEE International Conference on Bioinformatics and Biomedicine (BIBM), 2023.*
-
-- **CIKM 2022** — [Multi-task Learning with Adaptive Global Temporal Structure for Predicting Alzheimer's Disease Progression](https://doi.org/10.1145/3511808.3557406)<br>
-  **Menghui Zhou**, Yu Zhang, Tong Liu, Yun Yang, Po Yang.<br>
-  *ACM International Conference on Information and Knowledge Management (CIKM), 2022.*
-
-- **MSN 2021** — [Modeling Disease Progression Flexibly with Nonlinear Disease Structure via Multi-task Learning](https://doi.org/10.1109/MSN53354.2021.00063)<br>
-  **Menghui Zhou**, Xulong Wang, Yun Yang, Fengtao Nan, Yu Zhang, Jun Qi, Po Yang.<br>
-  *IEEE International Conference on Mobility, Sensing and Networking (MSN), 2021.*
 
 See my [Google Scholar profile](https://scholar.google.com/citations?user=t8Y_gnsAAAAJ) for the full publication record.
 
