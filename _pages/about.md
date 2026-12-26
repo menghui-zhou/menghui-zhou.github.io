@@ -48,6 +48,8 @@ I develop multi-task and statistical learning methods for **single-disease and c
 
 # 🔥 News
 
+- **2026.12:** Two of our papers will appear at **ICLR 2027**, one on [robustness to label noise](https://arxiv.org/abs/2612.02328) and the other on [out-of-distribution generalisation](https://arxiv.org/abs/2609.21001).
+- **2026.12:** Our paper *Generalisable ReduNet* was part of the [IoTBDH Workshop at IEEE BIBM 2026](https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_Full.html#ws19).
 - **2026.10:** My Ph.D. thesis has been submitted; I am awaiting my viva.
 - **2026.09:** My paper *Less Structure is More: Minimal Representations for Supervised Learning* was accepted by NeurIPS 2026.
 - **2026.09:** Our preprint [On the Limits of Maximal Coding Rate Reduction for Out-of-Distribution Generalisation](https://arxiv.org/abs/2609.21001) is available on arXiv (17 September 2026).
@@ -62,9 +64,21 @@ I develop multi-task and statistical learning methods for **single-disease and c
 
 Google Scholar citations: **<span id="total_cit" title="Last checked: {{ site.data['google-scholar'].updated | slice: 0, 10 }}">{{ site.data['google-scholar'].citedby }}</span>** · [Google Scholar](https://scholar.google.com/citations?user=t8Y_gnsAAAAJ&hl=en)
 
+- **ICLR 2027** — [Elastic Coding: Robust Maximal Coding Rate Reduction under Label Noise](https://arxiv.org/abs/2612.02328)<br>
+  **Menghui Zhou**, Vitaveska Lanfranchi, Po Yang.<br>
+  *International Conference on Learning Representations (ICLR), 2027.*
+
+- **ICLR 2027** — [On the Limits of Maximal Coding Rate Reduction for Out-of-Distribution Generalisation](https://arxiv.org/abs/2609.21001)<br>
+  **Menghui Zhou**, Gaoshan Bi, Vitaveska Lanfranchi, Po Yang.<br>
+  *International Conference on Learning Representations (ICLR), 2027.*
+
 - **NeurIPS 2026** — [Less Structure is More: Minimal Representations for Supervised Learning](https://openreview.net/forum?id=yt1Bywu2lu)<br>
   **Menghui Zhou**, Vitaveska Lanfranchi, Po Yang.<br>
   *Conference on Neural Information Processing Systems (NeurIPS), 2026.*
+
+- **BIBM 2026 Workshop** — [Generalisable ReduNet: The Simplest Class-Wise Structure for White-Box Representation Learning](https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_Full.html#ws19)<br>
+  **Menghui Zhou**, Xulong Wang, Gaoshan Bi, Jun Qi, Po Yang.<br>
+  *IoTBDH Workshop, IEEE International Conference on Bioinformatics and Biomedicine (BIBM), 2026.*
 
 - **TKDE 2024** — [Integrating Visualised Automatic Temporal Relation Graph into Multi-Task Learning for Alzheimer's Disease Progression Prediction](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10495318)<br>
   **Menghui Zhou**, Xulong Wang, Tong Liu, Yun Yang, Po Yang.<br>
