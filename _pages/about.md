@@ -101,6 +101,8 @@ See my [Google Scholar profile](https://scholar.google.com/citations?user=t8Y_gn
 
 # 🎖 Honors and Awards
 
+- **2026:** Top Reviewer, NeurIPS.
+- **2026:** Golden Reviewer, ICML.
 - **2024:** First Prize, Ph.D. Poster Competition, University of Sheffield.
 - **2024:** IEEE BIBM Travel Grant.
 - **2023:** EPSRC Ph.D. Scholarship.
