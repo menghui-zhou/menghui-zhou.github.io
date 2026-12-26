@@ -94,7 +94,7 @@ See my [Google Scholar profile](https://scholar.google.com/citations?user=t8Y_gn
 
 # 🌈 Professional Activities
 
-- **Conference reviewing / programme committee service:** ICML, NeurIPS, ICLR, AAAI and KDD.
+- **Conference reviewing / programme committee service:** ICML, NeurIPS, ICLR, CVPR, AAAI, KDD and WWW.
 - **Journal reviewing:** IEEE Transactions on Knowledge and Data Engineering (TKDE), IEEE Transactions on Neural Networks and Learning Systems (TNNLS), Pattern Recognition (PR), Knowledge-Based Systems (KBS) and Engineering Applications of Artificial Intelligence (EAAI).
 
 <span class='anchor' id='awards'></span>
