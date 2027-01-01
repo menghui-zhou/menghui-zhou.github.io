@@ -21,7 +21,7 @@ I am a Ph.D. researcher in Computer Science at the [University of Sheffield](htt
 
 My research focuses on **general-purpose, trustworthy white-box deep learning grounded in information theory**. I also have extensive experience and a strong interest in developing **machine learning algorithms for healthcare**, particularly disease progression modelling and biomarker identification.
 
-I received my M.Sc. in Computer Science from [Yunnan University](http://www.sei.ynu.edu.cn/) (2020–2023), where I studied Alzheimer's disease progression using multi-task learning, and my B.S. in Software Engineering from [Sun Yat-sen University](https://cse.sysu.edu.cn/) (2013–2017).
+I received my bachelor's degree from [Sun Yat-sen University](https://cse.sysu.edu.cn/).
 
 I welcome research collaborations and opportunities in trustworthy AI and machine learning for healthcare. Please [get in touch](mailto:menghui.zhou@sheffield.ac.uk).
 
